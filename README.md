@@ -19,3 +19,7 @@ To analyze Blinkit sales data and understand business performance through intera
 
 ## Project File
 The Power BI dashboard file (`.pbix`) is available in this repository.
+
+## Dashboard Preview
+
+![Blinkit Dashboard](blinkit-dashboard.png)
