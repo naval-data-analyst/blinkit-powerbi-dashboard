@@ -22,4 +22,4 @@ The Power BI dashboard file (`.pbix`) is available in this repository.
 
 ## Dashboard Preview
 
-![Blinkit Dashboard](blinkit-dashboard.png)
+![Blinkit Dashboard](Screenshot%202026-12-22%20214530.png)
